@@ -1,0 +1,3 @@
+^\.github$
+^.*\.Rcheck$
+^.*\.tar\.gz$

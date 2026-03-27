@@ -1,0 +1,19 @@
+Package: optionpricing
+Type: Package
+Title: Black-Scholes Option Pricing and Greeks
+Version: 0.1.0
+Author: Projet Quant [aut, cre]
+Maintainer: Projet Quant <quant@example.com>
+Authors@R: person("Projet", "Quant", email = "quant@example.com", role = c("aut", "cre"))
+Description: Pricing of European vanilla options (call/put) under the
+    Black-Scholes model and computation of Delta, Gamma, Vega, Theta, and Rho.
+    Includes a small interactive CLI script.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    stats
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
